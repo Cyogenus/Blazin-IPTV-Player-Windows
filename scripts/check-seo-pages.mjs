@@ -153,6 +153,33 @@ for (const file of walk(docs).filter((item) => item.toLowerCase().endsWith(".htm
   }
 }
 
+// All preferred pages must be discoverable through ordinary links from the homepage.
+const pagesByUrl = new Map(indexablePages.map((page) => [page.canonical, page]));
+const reachable = new Set();
+const pending = [site + "/"];
+while (pending.length) {
+  const url = pending.pop();
+  if (reachable.has(url) || !pagesByUrl.has(url)) continue;
+  reachable.add(url);
+  const page = pagesByUrl.get(url);
+  for (const match of page.html.matchAll(/<a\b[^>]*>/gi)) {
+    const href = attribute(match[0], "href");
+    const rel = attribute(match[0], "rel").toLowerCase().split(/\s+/);
+    if (!href || rel.includes("nofollow")) continue;
+    try {
+      const target = new URL(href, url);
+      target.hash = "";
+      target.search = "";
+      if (pagesByUrl.has(target.href) && !reachable.has(target.href)) pending.push(target.href);
+    } catch {
+      // Invalid local references are reported by the existing link audit.
+    }
+  }
+}
+for (const url of sitemapUrls) {
+  if (!reachable.has(url)) errors.push(`${url}: sitemap URL is not reachable from the homepage through canonical internal links`);
+}
+
 const titles = new Map();
 const headings = new Map();
 for (const page of indexablePages) {
