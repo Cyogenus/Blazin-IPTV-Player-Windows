@@ -6,7 +6,7 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 **Official website:** [BLAZIN IPTV Player](https://windowsiptv.com/) · [Windows player overview](https://windowsiptv.com/windows-iptv-player/) · [Compare Windows players](https://windowsiptv.com/best-iptv-player-for-windows/)
 
-> **Version 1.1.21.0 is now available on the Microsoft Store with a free 7-day trial.**
+> **New in v1.1.22.0 — STB WebView now supports Stalker/MAG and Xtream Codes.**
 >
 > [Download BLAZIN IPTV Player from the Microsoft Store](https://apps.microsoft.com/detail/9NQ5S0FFCN8T?cid=Blazin_github)
 
@@ -20,18 +20,16 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 <img width="2545" height="1329" alt="BLAZIN IPTV Player" src="https://github.com/user-attachments/assets/9201c9d1-13b6-4939-8cf6-7b03c96ae9f4" />
 
-## New in Version 1.1.21.0
+## New in Version 1.1.22.0
 
-Version 1.1.21.0 focuses on Internal Media Player usability, playback information, and cleaner resizing.
+Open **View → STB WebView** for a TV-style interface inside BLAZIN. Compatible Stalker and MAG/MAC portals display their own interface, and Xtream Codes now works in STB WebView too.
 
-### Internal Media Player Improvements
+* Reuse your current session or sign in with the portal details already entered in BLAZIN.
+* Use the **Profile** menu in WebView to switch between saved Stalker/MAC and Xtream Codes profiles.
+* Browse Live TV, the TV guide, movies, and series where your source provides them.
+* Use Up and Down to change channels during fullscreen live playback. A compact banner shows channel and program information when available. For movies and episodes, use pause, seek, and available audio or subtitle tracks.
 
-* Fixed Internal Media Player resizing so the window maintains the correct video aspect ratio
-* Added optional VLC codec information displayed as an on-screen overlay
-* Added an **Always on Top** option for the Internal Media Player
-* Added automatic resolution labels for Live TV streams: **SD**, **HD**, and **4K**
-* Added automatic resolution labels for Movies: **SD**, **HD**, and **4K**
-* Added a cleaner, easier-to-use bottom-right corner resize grip
+Browser TV Mode is still available in this version and may be replaced by STB WebView in a future release. If you rely on Browser TV Mode, please [tell us how you use it](https://github.com/Cyogenus/Blazin-IPTV-Player-Windows/issues).
 
 ---
 
@@ -157,7 +155,7 @@ The app does not lock you into one login type, one playlist format, or one playb
 
 ## Download from Microsoft Store
 
-BLAZIN IPTV Player **1.1.21.0** is available on the Microsoft Store with a **free 7-day trial**.
+BLAZIN IPTV Player is available on the Microsoft Store with a **free 7-day trial**.
 
 [Download BLAZIN IPTV Player from the Microsoft Store](https://apps.microsoft.com/detail/9NQ5S0FFCN8T?cid=Blazin_github)
 
