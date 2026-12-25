@@ -37,12 +37,12 @@ BLAZIN IPTV Player is a native Windows IPTV player built for users who want to m
 - Supports Xtream Codes login
 - Supports STB MAC login
 - Supports Stalker Portal login
-- Includes STB WebView for compatible Stalker/MAG/MAC and Xtream Codes sources, with saved profile switching
+- Includes Blazin TV Mode for compatible Stalker/MAG/MAC and Xtream Codes sources, with saved profile switching, redesigned Live TV guide and movie/show browsing
 - Supports EPG / TV guide when provided by the user’s playlist or provider
 - Supports channel logos when available
 - Supports movie posters and series posters when available
 - Supports categories for Live TV, Movies, and Series
-- Supports search
+- Supports Main App Global Search across categories in each Live TV, Movies, and Series tab; press Enter to submit
 - Supports favorites
 - Supports playlist/category organization
 - Supports internal player

@@ -216,7 +216,7 @@ function sanitizeJsonLd(html, canonical, description, addSoftware, modified) {
       downloadUrl: store,
       operatingSystem: "Windows 10, Windows 11",
       applicationCategory: "MultimediaApplication",
-      softwareVersion: "1.1.22.0",
+      softwareVersion: "1.1.23.0",
       ...(modified ? { dateModified: modified } : {}),
       "@id": `${site}/#software`,
       image: `${site}/assets/app-icon.png`,

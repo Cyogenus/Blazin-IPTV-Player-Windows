@@ -6,7 +6,7 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 **Official website:** [BLAZIN IPTV Player](https://windowsiptv.com/) · [Windows player overview](https://windowsiptv.com/windows-iptv-player/) · [Compare Windows players](https://windowsiptv.com/best-iptv-player-for-windows/)
 
-> **New in v1.1.22.0 — STB WebView now supports Stalker/MAG and Xtream Codes.**
+> **New in v1.1.23.0 — Main App Global Search and the redesigned Blazin TV Mode.**
 >
 > [Download BLAZIN IPTV Player from the Microsoft Store](https://apps.microsoft.com/detail/9NQ5S0FFCN8T?cid=Blazin_github)
 
@@ -20,16 +20,28 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 <img width="2545" height="1329" alt="BLAZIN IPTV Player" src="https://github.com/user-attachments/assets/9201c9d1-13b6-4939-8cf6-7b03c96ae9f4" />
 
-## New in Version 1.1.22.0
+## New in Version 1.1.23.0
 
-Open **View → STB WebView** for a TV-style interface inside BLAZIN. Compatible Stalker and MAG/MAC portals display their own interface, and Xtream Codes now works in STB WebView too.
+### Main App Global Search
 
-* Reuse your current session or sign in with the portal details already entered in BLAZIN.
-* Use the **Profile** menu in WebView to switch between saved Stalker/MAC and Xtream Codes profiles.
-* Browse Live TV, the TV guide, movies, and series where your source provides them.
-* Use Up and Down to change channels during fullscreen live playback. A compact banner shows channel and program information when available. For movies and episodes, use pause, seek, and available audio or subtitle tracks.
+* Search across all Live TV channels, Movies, and Series in the selected tab without opening individual categories.
+* Press **Enter** to submit a search, rather than sending a new provider request for every keystroke.
+* Improved server-side global search for compatible Stalker/MAC portals, with parallel movie result-page loading, caching, and fewer redundant requests.
+* Global search also supports Xtream Codes and M3U playlists.
 
-Browser TV Mode is still available in this version and may be replaced by STB WebView in a future release. If you rely on Browser TV Mode, please [tell us how you use it](https://github.com/Cyogenus/Blazin-IPTV-Player-Windows/issues).
+### Introducing Blazin TV Mode
+
+Open **View → Blazin TV Mode** for a redesigned, large-screen interface supporting compatible Stalker/MAG/MAC and Xtream Codes sources. Blazin TV Mode replaces the previous Browser TV Mode and STB WebView menu entry.
+
+* Live TV guide with channel logos, live previews, a timeline, and program information when supplied by the source.
+* Poster-focused Movies and TV Shows browsing with artwork, backdrops, ratings, descriptions, seasons, and episodes where available.
+* Improved keyboard, mouse, and remote navigation, smoother scrolling and page transitions, and fullscreen or windowed viewing.
+* Favorites, viewing history, saved profile switching, synchronized main-app color themes, and optional navigation sound effects.
+* Reuse your current session or sign in with the connection details already entered in BLAZIN.
+
+### Performance and Stability
+
+Improved playlist and search loading, caching, network efficiency, interface responsiveness, and navigation. Various bug fixes and stability improvements.
 
 ---
 
@@ -39,7 +51,7 @@ Browser TV Mode is still available in this version and may be replaced by STB We
 BLAZIN IPTV Player is designed to fit different Windows setups:
 
 * Use the **compact desktop interface** when you want a smaller player that stays out of the way.
-* Switch to **TV Mode** when you want a larger interface for a television, big monitor, mini PC, or couch-style setup.
+* Switch to **Blazin TV Mode** when you want a larger interface for a television, big monitor, mini PC, or couch-style setup.
 * Use the built-in player or a compatible external media player depending on your setup.
 
 ---
@@ -107,14 +119,14 @@ It works well for:
 * Mini PCs
 * Users who want to keep the player open while using other apps
 
-When you want a larger experience, switch to TV Mode.
+When you want a larger experience, switch to Blazin TV Mode.
 
 ---
 
 ## Key Features
 
 * All-in-one Windows IPTV player
-* New TV Mode for large-screen browsing
+* Blazin TV Mode for large-screen browsing
 * Compact desktop interface
 * Xtream Codes support
 * STB MAC support
@@ -124,7 +136,7 @@ When you want a larger experience, switch to TV Mode.
 * M3U Plus playlist support
 * Playlist-file profiles
 * Live TV, Movies, and Series sections
-* Categories, search, and favorites
+* Categories, global search, and favorites
 * EPG support when available from the source
 * Channel logos when available
 * Movie and Series artwork when metadata is available
