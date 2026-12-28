@@ -6,7 +6,7 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 **Official website:** [BLAZIN IPTV Player](https://windowsiptv.com/) · [Windows player overview](https://windowsiptv.com/windows-iptv-player/) · [Compare Windows players](https://windowsiptv.com/best-iptv-player-for-windows/)
 
-> **New in v1.1.23.0 — Main App Global Search and the redesigned Blazin TV Mode.**
+> **New in v1.1.24.0 — Completed Movies and TV Shows in Blazin TV Mode, now under the Mode menu.**
 >
 > [Download BLAZIN IPTV Player from the Microsoft Store](https://apps.microsoft.com/detail/9NQ5S0FFCN8T?cid=Blazin_github)
 
@@ -20,7 +20,22 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 <img width="2545" height="1329" alt="BLAZIN IPTV Player" src="https://github.com/user-attachments/assets/9201c9d1-13b6-4939-8cf6-7b03c96ae9f4" />
 
-## New in Version 1.1.23.0
+## New in Version 1.1.24.0
+
+Blazin TV Mode delivers a more polished large-screen experience for Live TV, Movies, and TV Shows.
+
+* Completed the Movies and TV Shows sections with polished poster layouts and dedicated details screens.
+* Play available trailers directly within Blazin TV Mode and mark movies and TV shows as Favorites.
+* Improved season and episode browsing and keyboard, remote, and mouse navigation.
+* Automatically scroll long titles and channel names to reveal the full text.
+* Refined the Live TV guide, channel highlighting, and rounded video preview player.
+* Improved profile switching, WebView2 stability, and overall responsiveness.
+* Blazin TV Mode is now under the **Mode** menu instead of View.
+* Various visual refinements, performance improvements, and bug fixes.
+
+---
+
+## Previous Release — Version 1.1.23.0
 
 ### Main App Global Search
 
@@ -31,7 +46,7 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 ### Introducing Blazin TV Mode
 
-Open **View → Blazin TV Mode** for a redesigned, large-screen interface supporting compatible Stalker/MAG/MAC and Xtream Codes sources. Blazin TV Mode replaces the previous Browser TV Mode and STB WebView menu entry.
+Open **Mode → Blazin TV Mode** (as of v1.1.24.0) for a redesigned, large-screen interface supporting compatible Stalker/MAG/MAC and Xtream Codes sources. Blazin TV Mode replaces the previous Browser TV Mode and STB WebView menu entry.
 
 * Live TV guide with channel logos, live previews, a timeline, and program information when supplied by the source.
 * Poster-focused Movies and TV Shows browsing with artwork, backdrops, ratings, descriptions, seasons, and episodes where available.

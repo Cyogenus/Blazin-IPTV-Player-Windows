@@ -21,10 +21,10 @@ const tvModeGuide = `${startMarker}
 
 <h3>Opening TV Mode</h3>
 <ol class="steps">
-<li>Load your playlist, portal, or saved profile in BLAZIN IPTV Player.</li>
-<li>Open the <strong>View</strong> menu and choose <strong>Open Browser TV Mode</strong>.</li>
+<li>Connect using a compatible Stalker/MAG/MAC or Xtream Codes source or saved profile in BLAZIN IPTV Player.</li>
+<li>Open the <strong>Mode</strong> menu and choose <strong>Blazin TV Mode</strong>.</li>
 <li>TV Mode opens using the source or saved profile available from the desktop app.</li>
-<li>Choose <strong>Live TV</strong>, <strong>Movies</strong>, or <strong>Series</strong> from the left navigation rail.</li>
+<li>Choose <strong>Live TV</strong>, <strong>Movies</strong>, or <strong>TV Shows</strong> from the left navigation rail.</li>
 <li>Select a category, then select the channel, movie, series, season, or episode you want.</li>
 <li>Press <strong>Enter</strong> or use the on-screen Play control to start playback.</li>
 </ol>
@@ -33,7 +33,7 @@ const tvModeGuide = `${startMarker}
 <p>Choose a Live TV category and move through the channel list. When your source supplies EPG information, TV Mode can show the current program, upcoming programs, description, timing, and EPG timeline. Selecting another channel updates the program information for that channel.</p>
 
 <h3>Browsing Movies and Series</h3>
-<p>Movies and Series use a poster-focused large-screen layout. Choose a category, move through the artwork, and select an item to view available details. For Series, select the series first, then choose a season and episode when those details are supplied by your source.</p>
+<p>Movies and TV Shows use a poster-focused large-screen layout. Choose a category and select a title to open its detail screen. Play the video, watch an available trailer, or mark the title as a Favorite. For TV Shows, select a series and browse its seasons and episodes when available. Long selected titles scroll automatically.</p>
 
 <h3>Search and Favorites</h3>
 <p>Use Search to quickly filter the current TV Mode section. Favorites let you return to channels, movies, or series you use often without browsing the full source again.</p>
@@ -46,7 +46,6 @@ const tvModeGuide = `${startMarker}
 <li><strong><code>↑</code> / <code>↓</code></strong> — move to the previous or next item. During supported fullscreen Live TV playback, use Up/Down to change channels.</li>
 <li><strong><code>←</code> / <code>→</code></strong> — move across TV Mode rows and grids.</li>
 <li><strong><code>Enter</code></strong> — open or play the currently selected item.</li>
-<li><strong><code>/</code></strong> — open Search in Browser TV Mode.</li>
 <li><strong><code>Esc</code></strong> — close Search or the playback view, or leave fullscreen where applicable.</li>
 </ul>
 </div>

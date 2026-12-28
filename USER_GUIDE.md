@@ -232,7 +232,7 @@ The **Series** tab displays TV series when supported by your source.
 1. Click the **Series** tab.
 2. Open a series category.
 3. Select a series.
-4. Choose a season.
+4. From the details screen, browse seasons or watch an available trailer and mark the show as a Favorite.
 5. Choose an episode.
 6. Double-click the episode to play it.
 
@@ -269,11 +269,10 @@ TV Mode is BLAZIN IPTV Player's large-screen interface for Live TV, Movies, and 
 
 ### Opening TV Mode
 
-1. Load your playlist, portal, or saved profile in BLAZIN IPTV Player.
-2. Open the **View** menu.
-3. Choose **Open VLC TV Mode**.
-4. If your build includes the legacy browser option, **Open Browser TV Mode (Legacy)** can be used as a fallback.
-5. Select the profile you want to use if TV Mode asks you to choose one.
+1. Connect using a compatible Stalker/MAG/MAC or Xtream Codes source or saved profile in BLAZIN IPTV Player.
+2. Open the **Mode** menu.
+3. Choose **Blazin TV Mode**.
+4. Select a profile if prompted.
 
 ### Live TV in TV Mode
 
@@ -291,7 +290,7 @@ When your source supplies EPG data, TV Mode can show the current program, upcomi
 2. Choose a category.
 3. Move through the poster grid.
 4. Select a movie to view its details.
-5. Press `Enter` or use the Play control to start playback.
+5. Use Play to start the movie, Play Trailer when available, or mark it as a Favorite.
 
 ### Series in TV Mode
 
@@ -317,7 +316,6 @@ Use **Search** to quickly filter the current TV Mode section. Use **Favorites** 
 | `←` | Move left across TV Mode rows or grids |
 | `→` | Move right across TV Mode rows or grids |
 | `Enter` | Open or play the currently selected item |
-| `/` | Open Search in Browser TV Mode |
 | `Esc` | Close Search or playback view, go back where supported, or leave fullscreen |
 
 ### Fullscreen Live TV Channel Switching
@@ -367,7 +365,7 @@ Use the search box at the top-right of the desktop app to quickly find content.
 
 1. Click the **Search** field.
 2. Type part of a channel, movie, or series name.
-3. The current list will filter based on your search.
+3. Press `Enter` to search across all categories in the selected tab.
 4. Clear the search box to show the full list again.
 
 ---
@@ -472,7 +470,7 @@ Check the following:
 * If TV Mode has a profile selector, choose the correct saved profile.
 * Wait for categories and artwork to finish loading.
 * Try reloading the current TV Mode section.
-* If the primary VLC TV Mode has a problem and your build includes it, try **Browser TV Mode (Legacy)** as a fallback.
+* If Blazin TV Mode has a problem, reload the portal or check your saved profile.
 
 ### EPG Does Not Show
 
