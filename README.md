@@ -18,7 +18,7 @@ Whether you use **Xtream Codes**, **STB MAC**, **Stalker Portal**, **M3U files**
 
 ---
 
-<img width="2545" height="1329" alt="BLAZIN IPTV Player" src="https://github.com/user-attachments/assets/9201c9d1-13b6-4939-8cf6-7b03c96ae9f4" />
+<img width="2536" height="1350" alt="BLAZIN IPTV Player" src="docs/screenshots/tv-mode-live-tv-epg-v4.webp" />
 
 ## New in Version 1.1.24.0
 
