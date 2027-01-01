@@ -5,7 +5,7 @@ const docs = resolve(new URL("../docs/", import.meta.url).pathname.replace(/^\/(
 const files = ["index.html", "features.html", "screenshots.html", "user-guide.html"];
 const cacheVersion = "1170-tv6";
 const tvImages = [
-  { name: "tv-mode-live-tv-epg-v3.jpg" },
+  { name: "tv-mode-live-tv-epg-v4.webp" },
   { name: "tv-mode-movies-v2.jpg" },
   { name: "tv-mode-series-v2.jpg" }
 ];
@@ -32,7 +32,7 @@ for (const file of files) {
   const path = resolve(docs, file);
   const original = readFileSync(path, "utf8");
   let html = original
-    .replace(/screenshots\/tv-mode-live-tv-epg(?:-v2)?\.webp(?:\?[^"']*)?/gi, "screenshots/tv-mode-live-tv-epg-v3.jpg")
+    .replace(/screenshots\/tv-mode-live-tv-epg(?:(?:-v2)?\.webp|-v3\.jpg)(?:\?[^"']*)?/gi, "screenshots/tv-mode-live-tv-epg-v4.webp")
     .replace(/screenshots\/tv-mode-movies\.webp(?:\?[^"']*)?/gi, "screenshots/tv-mode-movies-v2.jpg")
     .replace(/screenshots\/tv-mode-series\.webp(?:\?[^"']*)?/gi, "screenshots/tv-mode-series-v2.jpg");
 
